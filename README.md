@@ -108,4 +108,5 @@ Aspiring Data Analyst | Microsoft Excel | Microsoft Power BI
 ---
 
 *This project was completed as part of a collaborative financial analytics case study.*
+
 Note: The Power BI report (.pbix) can be downloaded and opened using Microsoft Power BI Desktop to explore the report.
