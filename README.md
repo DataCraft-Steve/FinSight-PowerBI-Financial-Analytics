@@ -99,7 +99,7 @@ It showcases practical skills in data transformation, data modelling, DAX calcul
 
 **ARUTA STEPHEN IGAMA**
 
-Aspiring Data Analyst | Microsoft Excel | Microsoft Power BI
+Data Analyst | Microsoft Excel | Power BI | Financial Analytics | Data Visualization. 
 
 **Email:** Datacraft2306@gmail.com
 
